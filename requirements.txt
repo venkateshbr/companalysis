@@ -1,0 +1,16 @@
+python-dotenv
+requests
+openai
+langchain
+langchain-core
+langchain-openai
+langgraph
+yfinance
+pandas
+openpyxl
+python-pptx
+streamlit
+pydantic
+beautifulsoup4
+googlemaps
+instructor
